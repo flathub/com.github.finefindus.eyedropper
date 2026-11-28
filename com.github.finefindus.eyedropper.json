@@ -25,9 +25,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/FineFindus/eyedropper/releases/download/v2.2.1/eyedropper-2.2.1.tar.xz",
-                    "sha256": "d81cbebf74d676c1a9fb08b5d62bdd8bceedb774bd0d3f4dce614372eec9fa4d"
-
+                    "url": "https://github.com/FineFindus/eyedropper/releases/download/v2.2.2/eyedropper-2.2.2.tar.xz",
+                    "sha256": "59e2261229da1e28ef399539165d691ed3db5735d11396e32f8a5c990e03ba47"
                 }
             ]
         }
